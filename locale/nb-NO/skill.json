@@ -1,0 +1,20 @@
+{
+ "skill_id": "ovos-radio-provider-err.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-radio-provider-err",
+ "package_name": "ovos-radio-provider-err",
+ "pip_spec": "ovos-radio-provider-err",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "ERR",
+ "description": "ERR, Estlands allmennkringkaster, med programmene.",
+ "examples": [
+  "spill Vikerraadio",
+  "hva er det på Vikerraadio"
+ ],
+ "tags": [
+  "emkay",
+  "radio",
+  "radio guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-err/main/icon.png"
+}

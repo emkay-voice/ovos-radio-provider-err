@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-radio-provider-err"
+version = "0.1.0a1"
+description = "Estonia's public radio, ERR, for Emkay and OpenVoiceOS: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn with their programmes, music streams, and recordings. Off until you have read ERR's terms and turn it on."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "radio", "radio guide", "err", "vikerraadio", "estonia", "eesti", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-media-provider-radio>=0.1.0a4",
+    "tzdata",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-radio-provider-err"
+Issues = "https://github.com/emkay-voice/ovos-radio-provider-err/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-err/main/icon.png"
+
+[project.entry-points."ovos.radio.provider"]
+err = "ovos_radio_provider_err:ERRProvider"
+
+[tool.setuptools]
+packages = ["ovos_radio_provider_err"]
+
+[tool.setuptools.package-dir]
+ovos_radio_provider_err = ""
+
+[tool.setuptools.package-data]
+ovos_radio_provider_err = ["*.json", "*.png", "*.svg"]
